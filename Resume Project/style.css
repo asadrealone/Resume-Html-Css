@@ -1,0 +1,175 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:"Montserrat",sans-serif;
+background-color:#f2ebd1;
+}
+
+/* Resume Container */
+
+.resume{
+display:flex;
+max-width:1000px;
+margin:40px auto;
+background:white;
+box-shadow:0 10px 25px rgba(0,0,0,0.1);
+}
+
+
+/* LEFT SIDE */
+
+.left{
+width:33%;
+background:#3f4a5a;
+padding:30px;
+color:white;
+}
+
+.section{
+margin-bottom:25px;
+}
+
+.section h3{
+font-size:20px;
+font-weight:600;
+}
+
+.section h4{
+margin-top:10px;
+font-size:15px;
+
+}
+
+.line{
+width:100%;
+height:1px;
+background:rgba(255,255,255,0.3);
+margin:5px 0 15px;
+}
+
+.section p{
+font-size:14px;
+margin-bottom:10px;
+line-height:1.6;
+padding-left: 20px;
+}
+
+.section ul{
+padding-left:18px;
+margin-top:5px;
+}
+
+.section ul li{
+font-size:14px;
+margin-bottom:5px;
+padding-left: 20px;
+list-style-type: none;
+}
+
+
+/* RIGHT SIDE */
+
+.right{
+width:67%;
+padding:50px;
+}
+
+.header h1{
+font-size:40px;
+font-weight:700;
+color:#2f3640;
+}
+
+.header h3{
+font-size:22px;
+font-weight:500;
+color:#6c757d;
+margin-bottom:15px;
+}
+
+.header p{
+font-size:15px;
+color:#6c757d;
+line-height:1.7;
+margin-bottom:40px;
+}
+
+
+/* Section Titles */
+
+.content-section h3{
+font-size:22px;
+color:#2f3640;
+font-weight:600;
+}
+
+.underline{
+width:100%;
+height:1px;
+background:#c4d4da;
+margin:10px 0 30px;
+}
+
+
+/* Timeline */
+
+.timeline{
+position:relative;
+border-left:2px solid #6c757d;
+padding-left:30px;
+}
+
+.timeline-item{
+position:relative;
+margin-bottom:30px;
+}
+
+.dot{
+width:12px;
+height:12px;
+border-radius:50%;
+background:#6c757d;
+position:absolute;
+left:-22px;
+top:4px;
+}
+
+.timeline-content h4{
+font-size:16px;
+color:#2f3640;
+}
+
+.timeline-content strong{
+display:block;
+margin:5px 0 10px;
+font-size:14px;
+color:#6c757d;
+}
+
+.timeline-content ul{
+padding-left:20px;
+}
+
+.timeline-content li{
+font-size:14px;
+color:#6c757d;
+line-height:1.6;
+margin-bottom:5px;
+}
+
+
+/* Coursework */
+
+.coursework{
+padding-left:20px;
+}
+
+.coursework li{
+font-size:14px;
+margin-bottom:6px;
+color:#6c757d;
+}
